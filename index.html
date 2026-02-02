@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>RoboShare</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>⚡ RoboShare</h1>
+  <p>Share Real Robotics Inventions</p>
+</header>
+
+<main>
+
+  <!-- Upload Project -->
+  <section class="upload">
+    <h2>Publish Your Invention</h2>
+
+    <input type="text" id="title" placeholder="Project title">
+    <textarea id="description" placeholder="Explain how your invention works"></textarea>
+
+    <input type="file" id="image">
+    <input type="file" id="video">
+
+    <textarea id="code" placeholder="Paste your code here"></textarea>
+
+    <button onclick="publishProject()">Publish</button>
+  </section>
+
+  <!-- Projects Feed -->
+  <section class="projects" id="projects">
+    <h2>Published Inventions</h2>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 RoboShare – Built for real inventors</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
